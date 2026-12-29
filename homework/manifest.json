@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "id": "hw-animals",
+      "path": "homework/hw-animals.pdf",
+      "catalogId": "ws-pre-unit01-l02",
+      "sha256": "758c54aacce128048f0ebd3fe8b1b3faf8eb0b5e657c8578a2ad894bc250dfa0",
+      "pages": 1,
+      "label": "Bài tập demo, 1 trang",
+      "bytes": 556677
+    },
+    {
+      "id": "hw-positions",
+      "path": "homework/hw-positions.pdf",
+      "catalogId": "ws-pre-unit02-l02",
+      "sha256": "c030d96c58e8dd7d3d38970b9391141baedffb478324c40d97a88ff2a6fb51f8",
+      "pages": 1,
+      "label": "Bài tập demo, 1 trang",
+      "bytes": 630391
+    },
+    {
+      "id": "hw-park",
+      "path": "homework/hw-park.pdf",
+      "catalogId": "ws-a1-unit01-l01",
+      "sha256": "54fb0b68d65b0b3042846aa15827c52b511a47bd7343883f577970e9db24c0fe",
+      "pages": 1,
+      "label": "Bài tập demo, 1 trang",
+      "bytes": 500209
+    },
+    {
+      "id": "hw-backyard",
+      "path": "homework/hw-backyard.pdf",
+      "catalogId": "ws-g2-unit02",
+      "sha256": "51fb8ff784930994704e39ade47e5c3c4e9588a3ecbaedd563fb6083581ffcb0",
+      "pages": 1,
+      "label": "Bài tập demo, 1 trang",
+      "bytes": 497395
+    }
+  ]
+}
