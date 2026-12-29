@@ -14,8 +14,8 @@
 <title>Teacher Helen</title>
 <link rel="canonical" href="https://manhnhhdvn.github.io/helen/">
 <link rel="icon" href="./book.svg">
-  <script type="module" crossorigin src="./assets/index-BLTGxQdD.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BJbJGBbk.css">
+  <script type="module" crossorigin src="./assets/index-BeOedEHb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DG6ZbLYR.css">
 </head>
 <body>
 <a class="skip" href="#main">Đến nội dung chính</a>
@@ -77,20 +77,25 @@
 </div>
 <section id="schedule" class="wrap" aria-labelledby="schedule-title" hidden>
 <div class="schedule-header">
+<div>
 <h1 id="schedule-title">Thời khoá biểu</h1>
+<p class="schedule-demo"><strong>Candidate · Lịch học demo</strong><span>Dữ liệu demo · Lưu trên thiết bị này</span></p>
+</div>
 <div class="calendar-controls" role="group" aria-label="Chọn tuần">
 <button type="button" id="prev-week" aria-label="Tuần trước"><i data-icon="ChevronLeft"></i></button>
 <button type="button" id="today">Hôm nay</button>
 <button type="button" id="next-week" aria-label="Tuần sau"><i data-icon="ChevronRight"></i></button>
 </div>
 </div>
-<h2 id="week-label" aria-live="polite"></h2>
-<div class="week-grid"></div>
-<div class="schedule-empty">
-<i data-icon="CalendarDays"></i>
-<h3>Chưa có thời khoá biểu</h3>
-<p>Lịch học sẽ hiển thị tại đây khi được cập nhật.</p>
-</div>
+<h2 id="week-label"></h2>
+<p id="schedule-storage-notice" hidden></p>
+<p id="schedule-status" role="status"></p>
+<div class="week-grid" aria-labelledby="week-label"></div>
+<p class="schedule-empty" hidden>Tuần này chưa có buổi học.</p>
+<dialog id="schedule-dialog" aria-labelledby="schedule-dialog-title">
+<h2 id="schedule-dialog-title" tabindex="-1"></h2>
+<div class="schedule-dialog-content"></div>
+</dialog>
 </section>
 <section id="classroom" class="wrap class-page" hidden></section>
 <section id="assignments" class="wrap class-page" hidden></section>
